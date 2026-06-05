@@ -1,0 +1,8 @@
+﻿
+/bin
+/obj
+/Properties
+/.config
+*.sln
+/.vs
+RazorPages_BoilerPlate.csproj.user
